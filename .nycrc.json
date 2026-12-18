@@ -1,0 +1,14 @@
+{
+  "all": true,
+  "include": ["src/**/*.js", "src/**/*.jsx"],
+  "exclude": ["**/*.test.*", "**/node_modules/**"],
+  "extension": [".js", ".jsx"],
+  "parser-plugins": ["jsx"],
+  "report-dir": "coverage/e2e",
+  "reporter": ["text", "html", "json-summary", "lcov"],
+  "check-coverage": true,
+  "statements": 51,
+  "functions": 51,
+  "lines": 51,
+  "branches": 0
+}

@@ -1,0 +1,4 @@
+import { Link } from 'react-router-dom';
+export default function BookCard({ book }) {
+  return <article className="card flex flex-col items-start"><span className="badge">{book.genre}</span><h2 className="mt-4 text-xl font-semibold">{book.title}</h2><p className="muted mt-2">{book.author}</p><p className="isbn mt-3">ISBN {book.isbn}</p><div className="mt-5 mb-5 flex flex-wrap gap-3 text-sm"><span className={book.availableCopies ? 'available' : 'unavailable'}>{book.availableCopies} disponibles</span><span>{book.borrowedCopies} prestadas</span></div><div className="mb-5 text-sm"><p className="font-semibold">Personas con préstamo vigente</p>{book.borrowers.length ? <ul className="mt-2 space-y-1">{book.borrowers.map(user => <li key={user.id}><Link to={`/usuarios/${user.id}`}>{user.name}</Link></li>)}</ul> : <p className="muted mt-2">Sin préstamos vigentes.</p>}</div><Link className="button mt-auto" to={`/libros/${book.id}`}>Ver libro y préstamos</Link></article>;
+}

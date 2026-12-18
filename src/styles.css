@@ -1,0 +1,60 @@
+@import "tailwindcss";
+@layer base {
+  body { @apply m-0 bg-slate-50 text-slate-800 antialiased; font-family: Arial, Helvetica, sans-serif; line-height: 1.6; }
+  h1, h2, h3 { line-height: 1.25; }
+  a:focus-visible, button:focus-visible, select:focus-visible { outline: 3px solid #a8621e; outline-offset: 4px; }
+  a { text-underline-offset: 4px; }
+  button, select { font: inherit; }
+}
+@layer components {
+  .header, main, footer { @apply mx-auto w-[calc(100%-2rem)] max-w-6xl sm:w-[calc(100%-3rem)]; }
+  .header { @apply flex flex-wrap items-center justify-between gap-5 border-b border-slate-200 py-6; }
+  .brand { @apply flex items-center gap-3 text-lg font-bold no-underline sm:text-xl; }
+  .brand-icon { @apply grid h-11 w-11 shrink-0 place-items-center rounded-lg bg-emerald-800 text-xl text-white; }
+  .brand small { @apply block text-xs font-normal tracking-widest text-slate-500; }
+  nav { @apply flex flex-wrap gap-2; }
+  nav a { @apply rounded-md px-3 py-2 text-sm no-underline; }
+  nav a:hover, nav a.active { @apply bg-emerald-100 text-emerald-900; }
+  main { @apply pb-12; min-height: calc(100vh - 200px); }
+  .demo-notice { @apply mt-6 rounded-md bg-slate-100 px-4 py-3 text-sm text-slate-600; }
+  .intro { @apply max-w-3xl py-9 sm:py-11; }
+  .eyebrow { @apply mb-3 text-sm font-semibold tracking-widest text-emerald-800; }
+  h1 { @apply mb-4 text-3xl font-semibold tracking-tight sm:text-4xl; }
+  .intro > p:last-child, .detail-intro > p { @apply text-slate-600; }
+  .section-heading { @apply mb-6 flex flex-wrap items-center justify-between gap-4; }
+  .section-heading h2 { @apply text-xl font-semibold; }
+  .filter { @apply flex items-center gap-3 text-sm; }
+  select { @apply max-w-full appearance-none rounded-md border border-slate-300 bg-white py-2 pr-9 pl-3 text-slate-800; background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8'%3E%3Cpath d='m1 1 5 5 5-5' fill='none' stroke='%23315c4a' stroke-width='2'/%3E%3C/svg%3E"); background-position: right 12px center; background-repeat: no-repeat; }
+  .card { @apply rounded-lg border border-slate-200 bg-white p-6; }
+  .badge { @apply inline-block rounded bg-emerald-50 px-2 py-1 text-xs font-semibold text-emerald-800; }
+  .returned { @apply bg-slate-100 text-slate-600; }
+  .muted { @apply text-slate-600; }
+  .isbn { @apply break-all text-sm text-slate-500; }
+  .available { @apply font-medium text-emerald-800; }
+  .unavailable { @apply font-medium text-amber-900; }
+  .button { @apply inline-block cursor-pointer rounded-md border border-transparent bg-emerald-800 px-4 py-2.5 text-sm font-semibold text-white no-underline; }
+  .button:hover { @apply bg-emerald-900; }
+  .text-link, .card a:not(.button), .back-link { @apply text-emerald-800 underline; }
+  .back-link { @apply my-7 inline-block text-sm; }
+  .detail-intro { @apply mb-7 max-w-4xl; }
+  .detail-intro h1 { @apply mt-4; }
+  .detail-intro p { @apply mt-2; }
+  .stat { @apply rounded-lg border border-slate-200 bg-white p-5; }
+  .stat dt { @apply text-sm text-slate-600; }
+  .stat dd { @apply mt-2 text-3xl font-semibold; }
+  .facts { @apply mt-5 grid gap-3 text-sm; }
+  .facts div { @apply flex flex-wrap justify-between gap-2; }
+  .facts dt { @apply text-slate-600; }
+  .request-state, .empty-state { @apply rounded-lg border border-slate-200 bg-white px-6 py-9 text-center; }
+  .request-state { @apply my-6; }
+  .request-state h2, .empty-state h2, .empty-state h3 { @apply mb-3 text-xl font-semibold; }
+  .request-state p, .empty-state p { @apply mb-4 text-slate-600; }
+  .error { @apply border-amber-300; }
+  .actions { @apply flex flex-wrap items-center justify-center gap-5; }
+  .result-count { @apply mb-5 text-sm text-slate-600; }
+  .spinner { @apply mr-3 inline-block h-4 w-4 animate-spin rounded-full border-2 border-slate-200 border-t-emerald-800 align-middle motion-reduce:animate-none; }
+  footer { @apply flex flex-wrap justify-between gap-3 border-t border-slate-200 py-6 text-sm text-slate-500; }
+  footer span:first-child { @apply font-semibold text-emerald-800; }
+  .skip-link { @apply absolute -top-28 left-4 z-10 bg-white p-3 focus:top-3; }
+  .startup-error { @apply pt-20; }
+}

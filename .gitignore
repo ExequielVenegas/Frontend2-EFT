@@ -1,0 +1,14 @@
+node_modules/
+dist/
+.env
+.env.*
+*.log
+.idea/
+
+coverage/
+
+cypress/screenshots/
+cypress/videos/
+cypress/results/
+
+.nyc_output/
